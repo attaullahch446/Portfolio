@@ -77,25 +77,3 @@ a.profile-card:hover{transform:translateY(-4px);border-color:#4bd7f4}
 .contact-note .status-dot{flex:0 0 7px}
 @media(max-width:900px){.get-in-touch-grid{grid-template-columns:1fr;gap:35px}.social-links{max-width:560px}}
 @media(max-width:650px){.get-in-touch{padding-top:85px;padding-bottom:75px}.get-in-touch-copy h2{font-size:40px}.social-links{grid-template-columns:1fr}.social-link{padding:13px 15px}.contact-details{padding:13px}.contact-detail{padding:12px}.contact-detail-text strong{font-size:12px}}
-
-
-/* Center section titles and their explanatory subtitles consistently */
-.section-heading{
-  text-align:center;
-  margin-left:auto;
-  margin-right:auto;
-}
-.section-heading .section-subtitle{
-  max-width:760px;
-  margin:10px auto 0;
-  text-align:center;
-}
-.get-in-touch-copy > .section-kicker,
-.get-in-touch-copy > h2,
-.get-in-touch-copy > .get-in-touch-description{
-  text-align:center;
-}
-.get-in-touch-copy > .get-in-touch-description{
-  margin-left:auto;
-  margin-right:auto;
-}
