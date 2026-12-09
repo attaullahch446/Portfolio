@@ -41,3 +41,17 @@ window.addEventListener("scroll", () => {
     link.classList.toggle("active", link.getAttribute("href") === `#${current}`);
   });
 }, { passive: true });
+
+
+// Contact form: open a pre-filled email in the visitor's email application.
+const contactForm = document.getElementById("contactForm");
+contactForm?.addEventListener("submit", event => {
+  event.preventDefault();
+  const formData = new FormData(contactForm);
+  const name = String(formData.get("name") || "").trim();
+  const email = String(formData.get("email") || "").trim();
+  const message = String(formData.get("message") || "").trim();
+  const subject = encodeURIComponent("Portfolio contact from " + name);
+  const body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
+  window.location.href = "mailto:attaullahch446@gmail.com?subject=" + subject + "&body=" + body;
+});
