@@ -106,3 +106,25 @@ a.profile-card:hover{transform:translateY(-4px);border-color:#4bd7f4}
 @media(max-width:900px){
   .get-in-touch-heading{margin-bottom:35px}
 }
+
+
+/* Reference screenshot layout: contact details left and message form right */
+.get-in-touch-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch}
+.contact-info{padding:25px 0}
+.contact-info h3,.message-form h3{font:600 25px 'Space Grotesk';color:#edf5ff;margin-bottom:8px}
+.contact-intro,.message-form>p{font-size:13px;color:#91a1b7;margin-bottom:24px}
+.contact-info .contact-details{padding:0;border:0;background:none;box-shadow:none;gap:12px}
+.contact-info .contact-detail{padding:12px 14px;background:rgba(17,28,45,.72)}
+.connect-title{font:600 17px 'Space Grotesk';margin:27px 0 13px;color:#eaf3ff}
+.contact-info .social-links{display:grid;grid-template-columns:1fr;gap:10px}
+.contact-info .social-link{padding:10px 13px}
+.message-form{padding:30px;border:1px solid #2b3d57;border-radius:16px;background:linear-gradient(145deg,#142238,#0d1727);box-shadow:0 18px 55px rgba(0,0,0,.2);display:flex;flex-direction:column}
+.message-form>p{margin-bottom:22px}
+.message-form label{font-size:11px;color:#c5d2e4;margin:0 0 7px}
+.message-form input,.message-form textarea{width:100%;font:13px Inter,sans-serif;color:#edf5ff;background:#0a1423;border:1px solid #30435e;border-radius:8px;padding:13px 14px;margin-bottom:17px;outline:none;resize:vertical;transition:border-color .2s,box-shadow .2s}
+.message-form input::placeholder,.message-form textarea::placeholder{color:#64758d}
+.message-form input:focus,.message-form textarea:focus{border-color:#4bd7f4;box-shadow:0 0 0 3px rgba(75,215,244,.1)}
+.message-submit{border:0;cursor:pointer;align-self:flex-start;margin-top:2px}
+.form-hint{font-size:10px;color:#7f90a8;margin-top:12px}
+@media(max-width:900px){.get-in-touch-grid{grid-template-columns:1fr;gap:25px}.contact-info{padding:0}.contact-info .social-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.get-in-touch-grid{gap:22px}.message-form{padding:22px 17px}.contact-info .social-links{grid-template-columns:1fr}.contact-info h3,.message-form h3{font-size:22px}}
